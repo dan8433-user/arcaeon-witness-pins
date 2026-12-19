@@ -1,0 +1,14 @@
+{
+ "recipe": "rfc9162-consistency:sha256:v1",
+ "origin": "arcaeon.io/witness-pins/log/v1",
+ "old_size": 152,
+ "old_root": "AEUS0KCE0FEM1qGJ8LcLJye9vfk0EqB5tuaDwA7BVCQ=",
+ "new_size": 153,
+ "new_root": "7PDTgKnv60C3yUdVt1XEM16liXbs1nY82g1xX3UbO/c=",
+ "path": [
+  "8622c034daf2cc5464026ee2d1a0860f7aa5a6c1fc75374bf905cbdbbd53d1f6",
+  "190ef00f543e60a9027023bfbeb20f8971b8ecdde4eb04615dfede471f92e1d8",
+  "378e3c155c472aa70f7b1922522d4cb59f04760972f35199d8d10b40a4fda304",
+  "ae72fa0b31e1807677e4ac669a3ddcc810803d893fba347daf9b734d0a119493"
+ ]
+}
