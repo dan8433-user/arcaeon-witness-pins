@@ -1,0 +1,5 @@
+arcaeon.io/witness-pins/log/v1
+160
++HcE6DC69979A4iZ9+lzQjxvyHeA+rv2ueEgASSn7SU=
+
+— arcaeon.io/witness-log/2026-09-22 CXZd7Eq/9AZg5ofr3yWRhqFFpVKxlcb6cSMbD+jClqVbIQNXl6YCNTWqwfKd0WeUwPxbCycfXX8n79RUPDfUlYYscQE=
